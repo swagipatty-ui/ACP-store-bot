@@ -22,8 +22,8 @@ logging.basicConfig(
 logger = logging.getLogger(__name__)
 
 # ========== CONFIGURATION ==========
-TELEGRAM_TOKEN = 'YOUR_BOT_TOKEN_HERE'
-ADMIN_ID = YOUR_ADMIN_ID_HERE
+TELEGRAM_TOKEN = '8906981304:AAFZLim5RheYPWRBRSHzUB5B8DhzukNyfsc'
+ADMIN_ID = 7190018261
 
 # JEJELAYE API (Only Source)
 JEJELAYE_API_BASE_URL = 'https://jejelayegct.com.ng/api/v1'
@@ -32,10 +32,10 @@ API_NAME = "JEJELAYE"
 
 # Business Settings
 MARKUP_PERCENT = 43  # 43% markup on all prices
-CURRENCY = 'USD'
-USDT_ADDRESS = '9iSxbfgskyBdXEfniWTZ4pGUi4qXRnRGSuFu8dAVanbZ'
+Bank = 'opay'
+Bank account number = '8144841843'
 ADMIN_USERNAME = '@magicnigga'
-STORE_NAME = "🏪 PREMIUM ACCOUNTS STORE"
+STORE_NAME = "🏪 ACCOUNTS STORE"
 
 DATA_FILE = 'users.json'
 CACHE_FILE = 'products_cache.json'
